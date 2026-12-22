@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="marvel" fetch="https://github.com/nexus7super-ship-it" revision="lineage-24.0" />
+
+  <project path="hardware/motorola" name="LineageOS/android_hardware_motorola" remote="github" revision="lineage-24.0" />
+
+  <project path="device/motorola/marvel" name="android_device_motorola_marvel" remote="marvel" />
+  <project path="kernel/motorola/sm7635" name="android_kernel_motorola_sm7635" remote="marvel" />
+  <project path="kernel/motorola/sm7635-devicetrees" name="android_kernel_motorola_sm7635-devicetrees" remote="marvel" />
+  <project path="kernel/motorola/sm7635-modules" name="android_kernel_motorola_sm7635-modules" remote="marvel" />
+</manifest>
