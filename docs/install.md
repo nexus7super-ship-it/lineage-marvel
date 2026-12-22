@@ -6,7 +6,8 @@
 
 ## Requirements
 
-- Model **XT2605-1**. Check it in Settings > About phone.
+- Model **XT2605-1**. Check it in Settings > About phone. XT2605-2 and XT2605-4 use identical stock firmware and may
+  work, but are untested. Never use XT2605-3, it is a different device. See [other models](device.md#other-models).
 - The stock firmware **A171WEH.36-31**, exactly this version. Check the build number with
   `adb shell getprop ro.build.id`. Never install this ROM over a newer stock firmware: the package
   contains the 36-31 firmware images and would downgrade the phone, which can brick it
