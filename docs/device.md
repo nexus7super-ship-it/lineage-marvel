@@ -18,7 +18,7 @@
 
 ## Tested
 
-Calls, SMS and mobile data, VoLTE, Wi-Fi calling (congstar), Wi-Fi, Bluetooth audio, GPS, NFC, fingerprint
+Calls, mobile data, VoLTE, Wi-Fi calling (congstar), Wi-Fi, Bluetooth audio, GPS, NFC reading, fingerprint
 reader, all cameras, sensors, fast charging and SELinux in enforcing mode.
 
 ## Known limitations
@@ -27,4 +27,5 @@ reader, all cameras, sensors, fast charging and SELinux in enforcing mode.
 - No Dolby Atmos and no Motorola apps.
 - 60 fps video only with the main camera in 1080p.
 - The always-on display runs at 90 Hz.
-- FM radio, Bluetooth tethering and calls with a Bluetooth headset are untested.
+- Google Play may install a few Motorola partner apps after the setup, they can be uninstalled.
+- SMS, NFC payments, FM radio, Bluetooth tethering and calls with a Bluetooth headset are untested or not documented as tested.
