@@ -13,6 +13,7 @@ This repository holds the build script and the documentation. The code is in:
 **No stock firmware, vendor blobs or prebuilt ROMs are distributed here.** The build
 script downloads the stock firmware from the lolinet mirror and generates the vendor
 files on your computer. A finished ZIP contains those files, so keep it to yourself.
+See [what is not on GitHub](#what-is-not-on-github) for the reasons.
 
 ## Documentation
 
@@ -48,6 +49,19 @@ The script runs four steps, which can also be started one by one, for example `.
 - Builds are signed with the public test keys. See the
   [LineageOS wiki](https://wiki.lineageos.org/signing_builds) for using your own.
 - `./build.sh --help` lists the options.
+
+## What is not on GitHub
+
+| Not published | Reason |
+|---|---|
+| Vendor tree (`vendor/motorola/marvel`) | Contains proprietary Motorola and Qualcomm files without a license to redistribute them. `./build.sh blobs` generates it. |
+| Stock firmware | Belongs to Motorola and its suppliers. `./build.sh firmware` downloads it. |
+| Prebuilt ROM ZIPs | Contain the same proprietary files and firmware images. |
+| Google apps | Licensed by Google and not part of LineageOS. They can be installed separately, see [Installation](docs/install.md). |
+| Some supplier files from the device and kernel module history | Proprietary firmware, prebuilt objects and files marked as confidential. They were removed from the whole history, so the commit hashes differ from the original sources. marvel does not need them. |
+| Signing keys | Private. Anyone who has them could sign updates that the phone accepts as genuine. |
+| Logs and partition backups | Contain personal data such as phone numbers, locations and serial numbers, or data that belongs to a single phone. |
+| Development notes and internal tools | Written for one computer and mostly in German. They are not needed to build or install the ROM. |
 
 ## License
 
